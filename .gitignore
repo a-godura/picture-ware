@@ -25,3 +25,6 @@ samconfig.local.toml
 
 # Local data backups (may contain user data)
 .claude/backup/
+
+# Per-developer Xcode settings (signing team etc.)
+ios/Config/Local.xcconfig
