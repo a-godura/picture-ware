@@ -5,6 +5,9 @@
 // or run `security find-identity -v -p codesigning` after Xcode has created
 // your development certificate and read the ID in parentheses.
 //
+// Set the team HERE, not in Xcode's Signing & Capabilities tab: picking it
+// there writes it into the committed project file (and this repo is public).
+//
 // Free personal teams: the app expires after 7 days on the device; reinstall
 // from Xcode. (The bundle id is set in project.yml and can't be overridden
 // here.)
